@@ -1,0 +1,20 @@
+patient_name = input('Nhập họ và tên: ')
+patient_id = input('Nhập mã bệnh nhân (P001): ')
+heart_rate = int(input('Nhập nhịp tim (99): '))
+body_temperature = float(input('Nhập nhiệt độ cơ thể: '))
+weight = float(input('Nhập cân nặng: '))
+
+print('--- Phiếu khám bệnh ---\n')
+print('Họ và tên bệnh nhân: ', patient_name)
+print('Mã bệnh nhân: ', patient_id)
+print('Nhịp tim: ',heart_rate)
+print('Nhiệt độ cơ thể: ', body_temperature)
+print('Cân nặng: ', weight)
+
+print('--- Log ---\n')
+print('patient_name: ', type(patient_name))
+print('patient_id: ', type(patient_id))
+print('heart_rate: ', type(heart_rate))
+print('body_temperature: ', type(body_temperature))
+print('weight: ', type(weight))
+
